@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #00113b;
+  background: #f5f6f9;
+}
+
+main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.logo {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  margin: 8px 0 16px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 1.4rem;
+  padding-bottom: 8px;
+  border-bottom: 3px solid #db2f01;
+}
+
+fieldset,
+.campo {
+  margin: 0 0 16px;
+  padding: 12px;
+  border: 1px solid #c9cfdd;
+  border-radius: 6px;
+  background: #fff;
+}
+
+fieldset {
+  min-width: 0;
+}
+
+legend {
+  float: left;
+  width: 100%;
+  padding: 0;
+}
+
+legend,
+.campo > label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.opcao {
+  display: inline-block;
+  margin-right: 12px;
+}
+
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  color: #fff;
+  background: #00113b;
+  border: 0;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: #db2f01;
+}
+
+input[type="radio"] {
+  accent-color: #db2f01;
+}
+
+select:focus,
+textarea:focus {
+  outline: 2px solid #db2f01;
+}
+
+#agradecimento {
+  padding: 16px;
+  background: #fff;
+  border-left: 4px solid #db2f01;
+  border-radius: 6px;
+}
